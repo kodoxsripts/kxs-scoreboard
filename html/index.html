@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="scoreboard" class="hidden">
+        <div id="sb-inner">
+            <div id="sb-branding">
+                <div id="sb-logo">
+                    <img src="img/logo.png" alt="" id="sb-logo-img">
+                </div>
+                <div id="sb-server-info">
+                    <div id="sb-server-name">KodoXScripts</div>
+                    <div id="sb-player-count"><span id="sb-count-num">0 / 64</span> players</div>
+                </div>
+            </div>
+
+            <div class="sb-sep"></div>
+
+            <div id="sb-jobs"></div>
+
+            <div class="sb-sep"></div>
+
+            <div id="sb-stats">
+                <div class="sb-stat" id="stat-time">
+                    <i class="fa-regular fa-clock"></i>
+                    <span class="sb-stat-val" id="val-time">12:00</span>
+                </div>
+                <div class="sb-stat-dot"></div>
+                <div class="sb-stat" id="stat-fps">
+                    <span class="sb-stat-lbl">FPS</span>
+                    <span class="sb-stat-val" id="val-fps">60</span>
+                </div>
+                <div class="sb-stat-dot"></div>
+                <div class="sb-stat" id="stat-ping">
+                    <span class="sb-stat-lbl">PING</span>
+                    <span class="sb-stat-val" id="val-ping">0ms</span>
+                </div>
+            </div>
+
+            <div id="sb-credit">
+                <span id="sb-credit-text">KXS</span>
+                <div id="sb-credit-ping">
+                    <div id="sb-ping-dot"></div>
+                    <span id="sb-credit-ping-val">0ms</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
